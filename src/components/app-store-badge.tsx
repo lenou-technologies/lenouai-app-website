@@ -1,17 +1,13 @@
 import { config } from '@/lib/site';
 
-// Apple's official "Download on the App Store" badge, served by Apple Marketing Tools (Apple asks that the
-// badge artwork is never redrawn or altered). Without images, the link text still reads correctly.
+// "Download on the App Store" as a plain button (owner 11/12/2026). The badge picture was loaded from
+// tools.applemarketingtools.com and showed as a broken image when that site did not answer, so the site
+// now draws nothing it does not serve itself. Apple's badge may come back later only as a file in
+// public/ (downloaded from Apple Marketing Tools, never redrawn or changed).
 export function AppStoreBadge({ testId = 'link-app-store', light = false }: { testId?: string; light?: boolean }) {
   return (
-    <a href={config.appStoreUrl} className="app-store-badge" data-testid={testId}>
-      <img
-        src={`https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/${light ? 'white' : 'black'}/en-us?size=250x83`}
-        alt="Download on the App Store"
-        width={150}
-        height={50}
-        loading="lazy"
-      />
+    <a href={config.appStoreUrl} className={light ? 'btn app-store-btn app-store-btn-light' : 'btn btn-primary app-store-btn'} data-testid={testId}>
+      Download on the App Store
     </a>
   );
 }
