@@ -413,7 +413,6 @@ body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-i
 @media (min-width: 860px) { .video { grid-template-columns: 1fr 340px; } .video-frame { max-width: 340px; } }
 
 /* Apple's official App Store badge: keep its proportions and clear space. */
-.app-store-badge { display: inline-block; line-height: 0; border-radius: 10px; }
-.app-store-badge img { display: block; width: 150px; height: 50px; }
-.app-store-badge:focus-visible { outline: 3px solid hsl(var(--gold)); outline-offset: 4px; }
-.closing .app-store-badge { margin-top: 1.25rem; }
+.app-store-btn-light { background: hsl(var(--primary-foreground)); color: hsl(var(--green)); }
+.app-store-btn-light:hover { background: hsl(40 35% 90%); }
+.closing .app-store-btn { margin-top: 1.25rem; }
