@@ -47,7 +47,7 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <span className="status-pill hide-sm"><span className="dot" aria-hidden="true" />Coming soon</span>
+        <span className="status-pill hide-sm"><span className="dot" aria-hidden="true" />On the App Store</span>
         <button className="menu-btn" aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen(o => !o)} data-testid="button-menu">
           <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
           <span className={open ? 'burger open' : 'burger'} aria-hidden="true"><i /><i /></span>
@@ -75,7 +75,7 @@ export function Footer() {
       <div className="wrap footer-grid">
         <div>
           <Wordmark />
-          <p className="footer-note">Coming Soon on iOS and Android.</p>
+          <p className="footer-note">On the App Store for iPhone and iPad. Android coming soon.</p>
           <p className="footer-legal" data-testid="text-footer-legal">
             &copy; {year} {has(config.legalCompanyName) ? config.legalCompanyName : 'LeNou AI'}. All rights reserved.
             {!has(config.legalCompanyName) && <span className="pending-inline"> &middot; Legal company name pending</span>}
@@ -92,7 +92,7 @@ export function Footer() {
           </ul>
         </nav>
       </div>
-      <div className="wrap footer-fine">LeNou AI is an organization and productivity app in development. It is not a bank and does not provide lending, investment, tax, or legal advice.</div>
+      <div className="wrap footer-fine">LeNou AI is an organization and productivity app. It is not a bank and does not provide lending, investment, tax, or legal advice.</div>
     </footer>
   );
 }
