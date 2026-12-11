@@ -1,6 +1,7 @@
 import { Link } from 'wouter';
 import { Shell, COMPANY } from '@/components/site';
 import { ConceptPreview } from '@/components/concept';
+import { AppVideo } from '@/components/app-video';
 import { usePageMeta } from '@/lib/site';
 
 const FEATURES = [
@@ -31,6 +32,8 @@ export default function Home() {
           <div className="reveal d2"><ConceptPreview /></div>
         </div>
       </section>
+
+      <AppVideo />
 
       <section className="intro wrap" aria-labelledby="what-title">
         <p className="eyebrow">What LeNou AI is</p>

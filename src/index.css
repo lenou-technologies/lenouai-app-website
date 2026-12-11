@@ -398,3 +398,16 @@ body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-i
 .company-strip a { color: #e0b46e; text-decoration: none; font-weight: 600; }
 .company-strip a:hover { text-decoration: underline; }
 .company-strip :focus-visible { outline-color: #e0b46e; }
+
+/* Video (YouTube Short, 9:16). Loads from YouTube only after Play. */
+.video { display: grid; gap: 2rem 4rem; align-items: center; padding: clamp(3.5rem, 8vw, 6rem) 1.5rem; border-top: 1px solid hsl(var(--border)); }
+.video-copy h2 { max-width: 18ch; margin-bottom: 1rem; }
+.video-copy p { color: hsl(var(--muted-foreground)); max-width: 42ch; }
+.video-frame { position: relative; width: 100%; max-width: 300px; aspect-ratio: 9 / 16; justify-self: center; border-radius: 28px; overflow: hidden; background: hsl(var(--green)); box-shadow: 0 24px 60px -24px hsl(var(--ink) / 0.45); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-facade { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem; color: hsl(var(--primary-foreground)); text-decoration: none; background: radial-gradient(120% 70% at 50% 30%, hsl(var(--green-2)), hsl(var(--green))); }
+.video-play { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; background: hsl(var(--primary-foreground)); color: hsl(var(--green)); padding-left: 4px; transition: transform .2s ease; }
+.video-facade:hover .video-play, .video-facade:focus-visible .video-play { transform: scale(1.06); }
+.video-facade:focus-visible { outline: 3px solid hsl(var(--gold)); outline-offset: -6px; }
+.video-label { font-weight: 600; letter-spacing: .02em; }
+@media (min-width: 860px) { .video { grid-template-columns: 1fr 340px; } .video-frame { max-width: 340px; } }
